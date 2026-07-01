@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR6k0208/v1
+canonical_location: https://kanripo.org/bkk/KR6k0208/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 南山祖師禮讚文
+  identifiers:
+    alt_id:
+    - X74n1505
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1505.xml
+    old_id: X74n1505
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0208_000.yaml, hash: 'sha256:a97da76740bc103847ea4e8908ac2db54fd75cbf44c15d115189c142b14cd469'}
+  - {seq: 1, filename: KR6k0208_001.yaml, hash: 'sha256:0765fb90a3fbe6d993bf0fa9a03508d5944ccbfae1c987ed6ea3a6a1f0d9c5f1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0208_001.markers.yaml, hash: 'sha256:38f11ae9e38a8e56882b499c4a10a43eca87c3d5656d74db1e02dc63ae82e98a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1371
+  label: 南山祖師禮讚文
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-2
+    span:
+    - body
+    - 994
+    - 994
+  label: 至心懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-3
+    span:
+    - body
+    - 1211
+    - 1211
+  label: 至心勸請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-4
+    span:
+    - body
+    - 1243
+    - 1243
+  label: 至心隨喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-5
+    span:
+    - body
+    - 1275
+    - 1275
+  label: 至心迴向
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0208_X_001-mulu-6
+    span:
+    - body
+    - 1307
+    - 1307
+  label: 至心發願
+  type: mulu
+  level: 1
+hash: sha256:f2bedca30aa86959fbd28281011470c38c8e07ef24cd115cc15f334d38262223
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
