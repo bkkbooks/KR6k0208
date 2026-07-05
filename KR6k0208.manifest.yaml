@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0208_000.yaml, hash: 'sha256:a97da76740bc103847ea4e8908ac2db54fd75cbf44c15d115189c142b14cd469'}
-  - {seq: 1, filename: KR6k0208_001.yaml, hash: 'sha256:0765fb90a3fbe6d993bf0fa9a03508d5944ccbfae1c987ed6ea3a6a1f0d9c5f1'}
+  - {seq: 1, filename: KR6k0208_001.yaml, hash: 'sha256:b76c5ff03d119bef83841c0297a3643f8039d27279a288349d7d07b43f682692'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0208_001.markers.yaml, hash: 'sha256:38f11ae9e38a8e56882b499c4a10a43eca87c3d5656d74db1e02dc63ae82e98a'}
+  - {seq: 0, role: markers, filename: assets/KR6k0208_000.markers.yaml, hash: 'sha256:1921d898ea90ffad63001a60683c8e82ffb7212f4c96772ae8ce9435b9f8e3ee'}
+  - {seq: 1, role: markers, filename: assets/KR6k0208_001.markers.yaml, hash: 'sha256:9bb0e0d4cdc96a6bda2a7d0d654ba0a64aab8093c40ed9d96f448963e6fa331f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -96,7 +97,4 @@ table_of_contents:
   label: 至心發願
   type: mulu
   level: 1
-hash: sha256:f2bedca30aa86959fbd28281011470c38c8e07ef24cd115cc15f334d38262223
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3d2c13a3130cac11b74d8ad1c7da8eacd5f644228b67e4b7b1782413ce8afbd8
