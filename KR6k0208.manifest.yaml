@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0208/v1
 canonical_location: https://kanripo.org/bkk/KR6k0208/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 南山祖師禮讚文
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0208_000.yaml, hash: 'sha256:a97da76740bc103847ea4e8908ac2db54fd75cbf44c15d115189c142b14cd469'}
-  - {seq: 1, filename: KR6k0208_001.yaml, hash: 'sha256:b76c5ff03d119bef83841c0297a3643f8039d27279a288349d7d07b43f682692'}
+  - {seq: 1, filename: KR6k0208_001.yaml, hash: 'sha256:3b108d37dd50a67ae0b6f214c2287504f9681bf247cf58af816e212f27121a84'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0208_000.markers.yaml, hash: 'sha256:1921d898ea90ffad63001a60683c8e82ffb7212f4c96772ae8ce9435b9f8e3ee'}
-  - {seq: 1, role: markers, filename: assets/KR6k0208_001.markers.yaml, hash: 'sha256:9bb0e0d4cdc96a6bda2a7d0d654ba0a64aab8093c40ed9d96f448963e6fa331f'}
+  - {seq: 1, role: markers, filename: assets/KR6k0208_001.markers.yaml, hash: 'sha256:551e1f8e8eb80c4cc3a2a2c53ad93006b9aa6bb878b79368010b0e3e9e48c20a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -97,4 +97,7 @@ table_of_contents:
   label: 至心發願
   type: mulu
   level: 1
-hash: sha256:3d2c13a3130cac11b74d8ad1c7da8eacd5f644228b67e4b7b1782413ce8afbd8
+hash: sha256:698d1f0cfc1441ad277a658cef550b89f5fcfb3e43907bf2acee345e29571016
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
